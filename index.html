@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Cache busting meta tags -->
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Hello World App</title>
+    <script>
+        // Cache busting for CSS
+        var link = document.createElement('link');
+        link.rel = 'stylesheet';
+        link.href = 'styles.css?v=' + new Date().getTime();
+        document.head.appendChild(link);
+    </script>
+</head>
+<body>
+    <div id="app">
+        <h1 class="hello-text">HELLO WORLD</h1>
+    </div>
+
+    <script>
+        // Cache busting for script loading
+        const script = document.createElement('script');
+        script.src = `script.js?v=${Date.now()}`;
+        document.body.appendChild(script);
+    </script>
+</body>
+</html>
